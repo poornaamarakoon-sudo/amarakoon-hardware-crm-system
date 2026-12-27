@@ -1,0 +1,6 @@
+{
+  "name": "BuildCore Hardware ERP",
+  "description": "Construction hardware shop ERP and POS system with Google Sheets database integration, multi-brand inventory, FEFO batch tracking, invoicing, ledgers, and role-based access control.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
